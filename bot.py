@@ -189,7 +189,5 @@ if name == "main":
     threading.Thread(target=run_web, daemon=True).start()
     print("Bot is running...")
     bot.polling(none_stop=True)
-
-
-          
-            InlineKeyboardButton("🚫 مسدود کردن کاربر", callback_data=f"block_{uid}"),
+        
+InlineKeyboardButton("🚫 مسدود کردن کاربر", callback_data=f"block_{uid}"),
